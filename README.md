@@ -227,6 +227,29 @@ Let's get started: [Decoding Flash Attention in LLMs](https://outcomeschool.com/
 
 ---
 
+## How does Linear Attention work?
+
+In this blog, we will learn about how Linear Attention works. We will also see how normal attention works with queries, keys, and values, why it becomes slow on long text, how a small change in the order of multiplication removes that slowness, how Linear Attention becomes a running memory while generating text, what we lose in the process, and how modern versions fix these problems.
+
+We will cover the following:
+
+* What is attention?
+* Query, Key, and Value
+* How does normal attention work?
+* The problem: quadratic cost
+* The key idea behind Linear Attention
+* What is a feature map?
+* How does Linear Attention work?
+* Linear Attention as a running memory
+* Linear Attention in code
+* Normal Attention vs Linear Attention
+* What do we lose?
+* Modern versions of Linear Attention
+
+Let's get started: [How does Linear Attention work?](https://outcomeschool.com/blog/linear-attention)
+
+---
+
 # Part 3: Position
 
 Attention by itself has no sense of order - it treats a sentence like a bag of tokens. Positional embeddings are how the Transformer knows which token came first.
