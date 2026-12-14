@@ -304,6 +304,26 @@ Let's get started: [Math Behind RoPE (Rotary Position Embedding)](https://outcom
 
 ---
 
+## How do LLMs extend their Context Window? Position Interpolation and YaRN Explained
+
+In this blog, we will learn about how LLMs extend their Context Window. We will also see what a Context Window is, why we cannot just give longer text to a model, how RoPE marks positions and why it breaks on long text, how Position Interpolation squeezes positions into the known range, how NTK-aware scaling and YaRN improve on it by treating fast and slow parts differently, and where each approach works well and where it fails.
+
+We will cover the following:
+
+* What is a Context Window?
+* Why not just train on long text?
+* A quick look at RoPE
+* Why does a model fail on longer text?
+* Approach 1: Just use bigger positions
+* Approach 2: Position Interpolation
+* Approach 3: NTK-aware scaling
+* Approach 4: YaRN
+* Comparison of all approaches
+
+Let's get started: [How do LLMs extend their Context Window? Position Interpolation and YaRN Explained](https://outcomeschool.com/blog/context-window-extension)
+
+---
+
 # Part 4: The Other Layers
 
 Attention gets the fame, but a Transformer block is more than attention. The feed-forward network holds most of the parameters, and normalization keeps the whole thing trainable.
