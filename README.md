@@ -376,7 +376,7 @@ Let's get started: [RMSNorm (Root Mean Square Layer Normalization)](https://outc
 
 # Part 5: Variants
 
-The same core architecture stretches far beyond plain text models. Here are two variants you will meet everywhere: sparse expert models and Transformers for images.
+The same core architecture stretches far beyond plain text models. Here are three variants you will meet: sparse expert models, Transformers for images, and Looped Transformers that reuse the same layers again and again.
 
 ---
 
@@ -417,6 +417,26 @@ We will cover the following:
 * Quick Summary
 
 Let's get started: [Decoding Vision Transformer (ViT)](https://outcomeschool.com/blog/decoding-vision-transformer-vit)
+
+---
+
+## What is a Looped Transformer and How Does It Work?
+
+In this blog, we will learn about what a Looped Transformer is and how it works. We will also see how a normal Transformer works and why stacking more layers is costly, how looping the same layers gives the model more thinking steps, how the model keeps the original question in mind while looping, how it decides how many times to loop, how it thinks without writing words, and where it works well and where it fails.
+
+We will cover the following:
+
+* A quick look at how a normal Transformer works
+* The problem with stacking more and more layers
+* What is a Looped Transformer?
+* How does a Looped Transformer work?
+* Keeping the original question in mind
+* How many times should we loop?
+* Thinking without writing words
+* Advantages and disadvantages
+* Normal Transformer vs Looped Transformer
+
+Let's get started: [What is a Looped Transformer and How Does It Work?](https://outcomeschool.com/blog/looped-transformer)
 
 ---
 
